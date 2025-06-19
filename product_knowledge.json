@@ -1,0 +1,72 @@
+[
+  {
+    "category": "Mobile Apps",
+    "questions": [
+      {
+        "question": "How do I install a mobile app?",
+        "answer": "To install a mobile app, open your device's app store (Google Play Store for Android or App Store for iOS), search for the app, and tap 'Install' or 'Get'."
+      },
+      {
+        "question": "How do I update my mobile apps?",
+        "answer": "Go to your device's app store, navigate to 'Updates' or 'My apps', and tap 'Update' next to the app you want to update."
+      },
+      {
+        "question": "How do I install the customer app?",
+        "answer": "To install the customer app, open your device's app store, search for the name of the customer app, and tap 'Install' or 'Get'. Make sure you have a stable internet connection."
+      },
+      {
+        "question": "What can the customer app do?",
+        "answer": "The customer app allows you to manage your account, view and track orders, receive notifications, contact support, and access exclusive features and offers. Features may vary depending on the app version and your account type."
+      },
+      {
+        "question": "How do I uninstall a mobile app?",
+        "answer": "On Android, tap and hold the app icon, then select 'Uninstall'. On iOS, tap and hold the app icon, tap 'Remove App', then 'Delete App'."
+      },
+      {
+        "question": "Why is my app not working?",
+        "answer": "Try restarting the app, checking for updates, or restarting your device. If the problem persists, reinstall the app or contact customer support."
+      },
+      {
+        "question": "How do I enable notifications for the app?",
+        "answer": "Go to your device's settings, find 'Notifications', select the app, and enable notifications."
+      },
+      {
+        "question": "Can I use the app on multiple devices?",
+        "answer": "Most apps allow you to use the same account on multiple devices. Check the app's help section for specific instructions."
+      },
+      {
+        "question": "How do I reset my password in the app?",
+        "answer": "Open the app, go to the login screen, and tap 'Forgot Password'. Follow the instructions to reset your password via email or SMS."
+      },
+      {
+        "question": "How do I contact support through the app?",
+        "answer": "Open the app, go to the 'Help' or 'Support' section, and choose your preferred contact method (chat, email, or phone)."
+      }
+    ]
+  },
+  {
+    "category": "Operating Systems",
+    "questions": [
+      {
+        "question": "How do I check my phone's operating system version?",
+        "answer": "On Android, go to Settings > About phone > Software information. On iOS, go to Settings > General > About."
+      },
+      {
+        "question": "How do I update my phone's operating system?",
+        "answer": "On Android, go to Settings > System > System update. On iOS, go to Settings > General > Software Update."
+      },
+      {
+        "question": "Why can't I update my operating system?",
+        "answer": "Make sure your device is connected to Wi-Fi, has enough storage, and is charged. Some updates may not be available for older devices."
+      },
+      {
+        "question": "How do I free up storage on my phone?",
+        "answer": "Delete unused apps, clear app cache, remove old photos and videos, and transfer files to cloud storage or a computer."
+      },
+      {
+        "question": "How do I restart my phone?",
+        "answer": "On most devices, press and hold the power button, then select 'Restart' or 'Power off and restart'."
+      }
+    ]
+  }
+] 
